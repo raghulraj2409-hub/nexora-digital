@@ -945,3 +945,9 @@ footer p {
     transform: none;
 }
 }
+/* PRICING VISIBILITY FIX */
+.pricing.reveal {
+    opacity: 1;
+    transform: none;
+    visibility: visible;
+}
