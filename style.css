@@ -831,3 +831,117 @@ footer p {
         overflow-wrap: anywhere;
     }
 }
+.logo img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+/* PREMIUM PRICING SECTION */
+.pricing {
+    text-align: center;
+}
+
+.pricing .section-intro {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 55px;
+    align-items: stretch;
+}
+
+.price-card {
+    position: relative;
+    background: linear-gradient(145deg, #12243a, #0b1727);
+    border: 1px solid #29425b;
+    border-radius: 18px;
+    padding: 38px 28px;
+    text-align: left;
+    transition: .35s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--cyan);
+    box-shadow: 0 18px 40px #0005;
+}
+
+.price-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.price-card .price {
+    color: var(--cyan);
+    font-size: 34px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.price-card .price small {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.price-card > p:not(.price) {
+    color: var(--muted);
+    font-size: 13px;
+    min-height: 55px;
+}
+
+.price-card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.price-card li {
+    color: #dce6f2;
+    font-size: 13px;
+    padding: 10px 0;
+    border-bottom: 1px solid #263a50;
+}
+
+.price-card .btn {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.price-card.featured {
+    border: 2px solid var(--cyan);
+    box-shadow: 0 0 35px #36d9ed20;
+    transform: translateY(-10px);
+}
+
+.popular {
+    display: inline-block;
+    background: var(--cyan);
+    color: #07111f;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 7px 12px;
+    border-radius: 30px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .price-card.featured {
+    border: 2px solid var(--cyan);
+    box-shadow: 0 0 35px #36d9ed20;
+    transform: none;
+}
+}
